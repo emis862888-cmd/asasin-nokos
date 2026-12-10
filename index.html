@@ -1,55 +1,43 @@
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
-<meta name="description" content="ASASIN NOKOS.PY — katalog layanan digital dan bantuan pelanggan.">
-<title>ASASIN NOKOS.PY</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f">
+<meta name="description" content="ASIANOKOSS — katalog nomor bisnis dan layanan komunikasi digital yang transparan.">
+<title>ASIANOKOSS — Nomor Bisnis Digital</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#26354d;--muted:#9aabc2;--text:#f4f7fb;--gold:#d8b56d;--cyan:#73d5d0}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3150 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-a{color:inherit}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
-header{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ffffff18}
-.brand{font-weight:850;letter-spacing:.12em}.brand span{color:var(--gold)}nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a{text-decoration:none}
-.hero{padding:82px 0 66px;max-width:760px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-.045em;margin:16px 0 20px}.hero p{color:var(--muted);font-size:18px;max-width:650px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:750;border:1px solid var(--line)}.primary{background:var(--gold);color:#1a1b20;border-color:var(--gold)}.secondary{background:#ffffff08}
-section{padding:30px 0 60px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}h2{font-size:26px;margin:0}.sub{color:var(--muted);margin:5px 0 0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#17243a,#101a2b);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:175px}.icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#d8b56d1b;color:var(--gold);font-size:20px}.card h3{margin:14px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0}
-.notice{border:1px solid #d8b56d55;background:#d8b56d10;border-radius:16px;padding:18px 20px;color:#e8d9b7}
-footer{border-top:1px solid #ffffff18;padding:28px 0 40px;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:720px){nav{gap:12px;font-size:12px}.grid{grid-template-columns:1fr}.hero{padding:58px 0 45px}.section-head{display:block}}
+:root{--bg:#08111f;--panel:#101d30;--panel2:#14243a;--line:#263a55;--text:#f4f7fc;--muted:#9eafc6;--gold:#e6bd72;--mint:#7be0c3;--red:#ff8b8b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1b4260 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.brand{font-weight:950;letter-spacing:.12em;font-size:19px}.brand b{color:var(--gold)}nav{display:flex;gap:24px;color:var(--muted);font-size:13px}.navbtn,.btn{border:1px solid var(--line);padding:10px 16px;border-radius:11px;background:#ffffff08;color:var(--text);cursor:pointer;font-weight:750}.primary{background:var(--gold);color:#171b22;border-color:var(--gold)}.hero{padding:74px 0 48px;max-width:760px}.tag{color:var(--mint);font-weight:850;letter-spacing:.18em;text-transform:uppercase;font-size:11px}.hero h1{font-size:clamp(40px,7vw,70px);line-height:1.04;letter-spacing:-.05em;margin:14px 0}.hero h1 span{color:var(--gold)}.hero p{color:var(--muted);font-size:17px;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:36px;color:var(--muted);font-size:13px}.stats strong{display:block;color:var(--text);font-size:20px}
+section{padding:34px 0 48px}.head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}h2{font-size:26px;margin:0}.muted{color:var(--muted)}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.filters input,.filters select,.field input,.field textarea,.field select{background:#0b1728;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--text);min-width:0}.filters input{flex:1;min-width:180px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:20px}.flag{font-size:26px}.card h3{margin:10px 0 2px}.price{font-size:23px;font-weight:900;color:var(--gold);margin:12px 0}.pill{display:inline-block;border:1px solid #7be0c344;color:var(--mint);border-radius:30px;padding:3px 9px;font-size:11px}.card p{color:var(--muted);font-size:13px;min-height:40px}.card .btn{width:100%;margin-top:8px}.empty{display:none;padding:28px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:18px;border:1px solid var(--line);border-radius:15px;background:#ffffff06}.feature b{display:block;margin-bottom:5px}.notice{border:1px solid #e6bd7255;background:#e6bd720d;color:#e8d8b7;padding:18px;border-radius:14px;font-size:13px}
+footer{border-top:1px solid #ffffff18;padding:28px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+dialog{border:1px solid var(--line);border-radius:18px;background:#101d30;color:var(--text);width:min(480px,calc(100% - 28px));padding:24px}dialog::backdrop{background:#020711cc}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;color:var(--muted)}.field input,.field textarea{width:100%}.modal-actions{display:flex;gap:10px;margin-top:16px}.modal-actions>*{flex:1}.small{font-size:11px;color:var(--muted)}
+@media(max-width:760px){nav{display:none}.grid,.features{grid-template-columns:1fr}.hero{padding:55px 0 35px}.head{display:block}.stats{gap:18px}}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <div class="brand">ASASIN <span>NOKOS.PY</span></div>
-  <nav aria-label="Navigasi"><a href="#layanan">Layanan</a><a href="#info">Informasi</a><a href="#kontak">Kontak</a></nav>
-</header>
+<header class="wrap"><a class="brand" href="#">ASIA<b>NOKOSS</b></a><nav><a href="#katalog">Katalog</a><a href="#keunggulan">Keunggulan</a><a href="#keamanan">Keamanan</a></nav><a class="navbtn" href="#katalog">Lihat katalog ↗</a></header>
 <main class="wrap">
-  <section class="hero">
-    <div class="eyebrow">Digital service hub</div>
-    <h1>Layanan digital,<br><span style="color:var(--gold)">lebih tertata.</span></h1>
-    <p>Selamat datang di ASASIN NOKOS.PY. Temukan informasi layanan, lihat panduan pemesanan, dan hubungi dukungan pelanggan melalui kanal resmi.</p>
-    <div class="actions"><a class="btn primary" href="#layanan">Jelajahi layanan</a><a class="btn secondary" href="mailto:gavamemek@gmail.com">Hubungi bantuan</a></div>
-  </section>
-  <section id="layanan">
-    <div class="section-head"><div><h2>Layanan kami</h2><p class="sub">Informasi katalog dan dukungan.</p></div></div>
-    <div class="grid">
-      <article class="card"><div class="icon">⌕</div><h3>Katalog layanan</h3><p>Informasi kategori layanan digital yang tersedia dan ketentuan penggunaannya.</p></article>
-      <article class="card"><div class="icon">◎</div><h3>Status permintaan</h3><p>Gunakan kanal dukungan resmi untuk menanyakan perkembangan permintaan layanan.</p></article>
-      <article class="card"><div class="icon">✦</div><h3>Pusat bantuan</h3><p>Baca informasi umum dan hubungi tim bantuan jika membutuhkan penjelasan.</p></article>
-    </div>
-  </section>
-  <section id="info">
-    <div class="notice"><strong>Informasi keamanan</strong><br>Jangan pernah membagikan kata sandi, kode OTP, atau kode verifikasi kepada siapa pun. Situs ini tidak meminta atau menerima kode verifikasi akun pihak lain. Pastikan setiap layanan digunakan secara sah dan sesuai ketentuan penyedia terkait.</div>
-  </section>
-  <section id="kontak">
-    <div class="section-head"><div><h2>Butuh bantuan?</h2><p class="sub">Hubungi dukungan melalui email resmi.</p></div></div>
-    <a class="btn primary" href="mailto:gavamemek@gmail.com">gavamemek@gmail.com</a>
-  </section>
+<section class="hero"><div class="tag">COMMUNICATION SERVICES</div><h1>Nomor bisnis digital,<br><span>lebih mudah dikelola.</span></h1><p>Selamat datang di ASIANOKOSS. Jelajahi katalog nomor komunikasi untuk kebutuhan bisnis dan layanan pelanggan. Informasi ketersediaan dan harga dikonfirmasi oleh admin sebelum pemesanan.</p><div class="actions"><a class="btn primary" href="#katalog">Jelajahi katalog</a><a class="btn" href="#keamanan">Pelajari keamanan</a></div><div class="stats"><div><strong>Transparan</strong>Informasi sebelum pesan</div><div><strong>Terarah</strong>Konfirmasi admin</div><div><strong>Responsif</strong>Nyaman di ponsel</div></div></section>
+<section id="katalog"><div class="head"><div><h2>Katalog nomor</h2><div class="muted">Contoh kategori layanan komunikasi. Nomor dan harga final wajib diverifikasi admin.</div></div></div>
+<div class="filters"><input id="search" type="search" placeholder="Cari negara atau kategori..." aria-label="Cari katalog"><select id="region" aria-label="Filter negara"><option value="all">Semua negara</option><option value="Indonesia">Indonesia</option><option value="Malaysia">Malaysia</option><option value="Singapura">Singapura</option></select></div>
+<div class="grid" id="products">
+<article class="card" data-country="Indonesia"><div class="flag">🇮🇩</div><span class="pill">Permintaan bisnis</span><h3>Nomor bisnis Indonesia</h3><div class="price">Hubungi admin</div><p>Nomor komunikasi untuk kontak pelanggan dan kebutuhan operasional usaha.</p><button class="btn primary order" data-product="Nomor bisnis Indonesia">Ajukan permintaan</button></article>
+<article class="card" data-country="Malaysia"><div class="flag">🇲🇾</div><span class="pill">Permintaan bisnis</span><h3>Nomor bisnis Malaysia</h3><div class="price">Hubungi admin</div><p>Opsi nomor komunikasi untuk usaha yang melayani pelanggan di Malaysia.</p><button class="btn primary order" data-product="Nomor bisnis Malaysia">Ajukan permintaan</button></article>
+<article class="card" data-country="Singapura"><div class="flag">🇸🇬</div><span class="pill">Permintaan bisnis</span><h3>Nomor bisnis Singapura</h3><div class="price">Hubungi admin</div><p>Opsi nomor komunikasi untuk kebutuhan operasional dan layanan pelanggan.</p><button class="btn primary order" data-product="Nomor bisnis Singapura">Ajukan permintaan</button></article>
+</div><div class="empty" id="empty">Tidak ada kategori yang cocok dengan pencarian.</div></section>
+<section id="keunggulan"><div class="head"><div><h2>Kenapa ASIANOKOSS?</h2><p class="muted">Alur permintaan yang jelas dan mudah dipahami.</p></div></div><div class="features"><div class="feature"><b>◈ Informasi jelas</b><span class="muted">Rincian layanan, biaya, dan ketentuan dijelaskan sebelum transaksi.</span></div><div class="feature"><b>◎ Konfirmasi admin</b><span class="muted">Setiap permintaan ditinjau dan dikonfirmasi secara manual.</span></div><div class="feature"><b>✦ Tampilan responsif</b><span class="muted">Katalog nyaman digunakan dari ponsel maupun komputer.</span></div></div></section>
+<section id="keamanan"><div class="notice"><strong>Keamanan dan penggunaan yang bertanggung jawab</strong><br>ASIANOKOSS ditujukan untuk kebutuhan komunikasi bisnis yang sah. Layanan tidak menyediakan penerimaan, penjualan, atau penerusan OTP/kode verifikasi, dan tidak ditujukan untuk melewati verifikasi atau aturan platform lain. Jangan pernah membagikan kata sandi atau kode keamanan kepada siapa pun.</div></section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> ASASIN NOKOS.PY</span><span>Informasi layanan digital · Gunakan secara bertanggung jawab</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+<footer><div class="wrap foot"><span>© <span id="year"></span> ASIANOKOSS</span><span>Katalog informasi · Harga dan ketersediaan perlu konfirmasi admin</span></div></footer>
+<dialog id="orderDialog"><form id="orderForm"><h2>Ajukan permintaan</h2><p class="muted" id="selectedProduct"></p><div class="field"><label for="customer">Nama pemohon</label><input id="customer" required maxlength="80" placeholder="Nama Anda"></div><div class="field"><label for="contact">Kontak yang bisa dihubungi</label><input id="contact" required maxlength="80" placeholder="Email atau nomor kontak"></div><div class="field"><label for="details">Kebutuhan penggunaan</label><textarea id="details" rows="3" maxlength="500" placeholder="Jelaskan kebutuhan komunikasi bisnis Anda"></textarea></div><p class="small">Form ini hanya menyiapkan pesan pada perangkat Anda. Belum ada pembayaran atau penyimpanan pesanan otomatis.</p><div class="modal-actions"><button type="button" class="btn" id="closeDialog">Batal</button><button class="btn primary" type="submit">Buat pesan</button></div></form></dialog>
+<script>
+const $=s=>document.querySelector(s);$('#year').textContent=new Date().getFullYear();
+function filter(){const q=$('#search').value.toLowerCase(),r=$('#region').value;let n=0;document.querySelectorAll('.card').forEach(c=>{const ok=(r==='all'||c.dataset.country===r)&&c.textContent.toLowerCase().includes(q);c.style.display=ok?'':'none';if(ok)n++});$('#empty').style.display=n?'none':'block'}
+$('#search').addEventListener('input',filter);$('#region').addEventListener('change',filter);
+let product='';document.querySelectorAll('.order').forEach(b=>b.addEventListener('click',()=>{product=b.dataset.product;$('#selectedProduct').textContent=product;$('#orderDialog').showModal()}));
+$('#closeDialog').addEventListener('click',()=>$('#orderDialog').close());
+$('#orderForm').addEventListener('submit',e=>{e.preventDefault();const msg='Permintaan ASIANOKOSS%0AProduk: '+encodeURIComponent(product)+'%0ANama: '+encodeURIComponent($('#customer').value)+'%0AKontak: '+encodeURIComponent($('#contact').value)+'%0AKebutuhan: '+encodeURIComponent($('#details').value);const a=document.createElement('a');a.href='mailto:?subject='+encodeURIComponent('Permintaan ASIANOKOSS')+'&body='+msg;a.click();$('#orderDialog').close();});
+</script>
 </body></html>
